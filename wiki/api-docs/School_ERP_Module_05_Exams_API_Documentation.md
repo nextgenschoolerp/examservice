@@ -2,7 +2,7 @@
 
 - **Target Microservice**: `examservice` (Port `8086`, context path `/examservice`; test port `18086`)
 - **API Base Path**: `/api/v1/exams`
-- **Security Standard**: Bearer JWT from authservice, role-based access (`@PreAuthorize`, [`ExamRoles`](../../src/main/java/com/kvs/exam/config/ExamRoles.java)) and tenant isolation (`tenantId` claim); parents are matched on the `userId` claim
+- **Security Standard**: Bearer JWT from authservice, role-based access (`@PreAuthorize`, [`ExamRoles`](../../src/main/java/com/kvs/erp/exam/config/ExamRoles.java)) and tenant isolation (`tenantId` claim); parents are matched on the `userId` claim
 - **Traceability**: Micrometer tracing (`X-Trace-Id`, `X-Span-Id` echoed)
 - **BRD Specification**: [`story/module5/School_ERP_Module_05_Exams_Assessment_1000.md`](../../../story/module5/School_ERP_Module_05_Exams_Assessment_1000.md), data model [`module5.sql`](../../../story/module5/module5.sql)
 - **Postman**: [`postman/School_ERP_ExamService.postman_collection.json`](../../postman/School_ERP_ExamService.postman_collection.json)

@@ -71,4 +71,4 @@ kvs:
   # Shared GET …/access-rules (ms-core): endpoints with the permissions and roles their @PreAuthorize allows
   access-rules:
     path: /api/v1/exam/access-rules
-    base-package: com.kvs.exam
+    base-package: com.kvs.erp.exam
