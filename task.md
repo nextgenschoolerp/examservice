@@ -7,7 +7,7 @@ Execution of the `BRD_API_Generate` skill for **Module 05** based on [`story/mod
 ## 1. Input Specification & Target Microservice Resolution
 
 - **User Stories**: `US-05000`, `US-05003`, `US-05005`, `US-05006`, `US-05007`, `US-05008`, `US-05009`, `US-05010`, `US-05011`, `US-05013`, `US-05016`, `US-05018` (scenario 1 of each; the BRD's 1,000 entries are 50 variations of 20 base stories)
-- **Target Microservice**: `examservice`, base package `com.kvs.exam`
+- **Target Microservice**: `examservice`, base package `com.kvs.erp.exam`
 - **Port**: `8086`, context path `/examservice`, test port `18086`
 - **Database**: shared PostgreSQL database `authservice`, Hibernate `ddl-auto: update`
 - **Service Lifecycle Status**:
@@ -37,7 +37,7 @@ Execution of the `BRD_API_Generate` skill for **Module 05** based on [`story/mod
 The BRD rotates the eight actors across scenarios; roles were assigned by who does the work in a school (Evaluator shares `SUBJECT_TEACHER`; students have no login yet).
 
 ### Acceptance Criteria (each story)
-- [x] **AC-1 Privileges**: [`ExamRoles`](src/main/java/com/kvs/exam/config/ExamRoles.java); parents only their own children's published results
+- [x] **AC-1 Privileges**: [`ExamRoles`](src/main/java/com/kvs/erp/exam/config/ExamRoles.java); parents only their own children's published results
 - [x] **AC-2 Execution**: endpoints accept the documented payloads
 - [x] **AC-3 Validation**: `400 VALIDATION_FAILED` / `BAD_REQUEST`
 - [x] **AC-4 Persistence**: transactional services
